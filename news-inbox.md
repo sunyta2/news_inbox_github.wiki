@@ -1,4 +1,9 @@
 Welcome to the news_inbox_github wiki!
+line break\
+here\
+
+line break  
+here with 2 space
 
 
 # news inbox
