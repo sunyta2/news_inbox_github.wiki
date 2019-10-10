@@ -12,6 +12,8 @@ Welcome to the news_inbox_github wiki!
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg/300px-Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg)
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg/300px-Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg){ width: 200px; }
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg/300px-Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg =250x)
+ # (./pic/pic1s.png =250x)
 
 '트럼프 집토끼 이탈'..심상찮은 '탄핵 찬성' 여론 | Daum 뉴스: https://news.v.daum.net/v/20191008110154230
 
