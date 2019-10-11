@@ -15,3 +15,8 @@
 
 - look, yes
 
+
+- korean_fonts
+- cd /usr/ports/korean/nanumcoding-ttf/ && make install clean # FreshPorts -- Search: https://www.freshports.org/search.php?query=nanum&search=go&num=10&stype=name&method=match&deleted=excludedeleted&start=1&casesensitivity=caseinsensitive
+
+
